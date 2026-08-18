@@ -1,6 +1,6 @@
 # Mike Nguyen // TERMINAL
 
-**@quocanh261997**
+`@quocanh261997`
 
 `$ whoami`
 
@@ -11,7 +11,8 @@
 
 `$ ls`
 
-[Status](#status) · [Now](#now) · [Projects](#projects) · [Stack](#stack) · [Connect](#connect)
+[Status](#status) · [Now](#now) · [Projects](#projects) ·
+[Stack](#stack) · [Connect](#connect)
 
 ## Status
 
@@ -21,18 +22,17 @@
 - `base`: Hanoi, Vietnam
 - `focus`: AI agents, developer tools, system design
 - `availability`: open to good conversations
-- `last reviewed`: 2026-08-18
 
 ## Now
 
 `$ now --follow`
 
-<!-- Keep this block and the last-reviewed date together. This is a manual snapshot, not live telemetry. -->
+<!-- Update LAST REVIEWED whenever editing the current-work items below. -->
 
 - `NOW PLAYING`: tools that make hard systems feel navigable
 - `BUILDING`: [system-design-visualizer](https://github.com/quocanh261997/system-design-visualizer)
 - `EXPLORING`: agent workflows and reliable developer tooling
-- `MODE`: manual snapshot, not live telemetry
+- `MODE`: manually maintained snapshot, not live telemetry
 - `LAST REVIEWED`: 2026-08-18
 
 ## Projects
@@ -41,25 +41,32 @@
 
 ### system-design-visualizer
 
-A browser-based, drag-and-drop system design tool for practicing system design interviews, with diagrams, request-flow simulation, rule-based analysis, and export.
+A browser-based, drag-and-drop system design tool for practicing system design
+interviews, with diagrams, request-flow simulation, rule-based analysis, and export.
 
-`TypeScript` · `original project` · [Open the system-design-visualizer repository](https://github.com/quocanh261997/system-design-visualizer)
+`TypeScript` · `original project` ·
+[Open the system-design-visualizer repository](https://github.com/quocanh261997/system-design-visualizer)
 
 ### finance-agent-zalos
 
-A local-first prototype for authoring and repairing AI agents through synthetic finance workflows.
+A local-first prototype for authoring and repairing AI agents through synthetic
+finance workflows.
 
-`Python` · `original project` · [Open the finance-agent-zalos repository](https://github.com/quocanh261997/finance-agent-zalos)
+`Python` · `original project` ·
+[Open the finance-agent-zalos repository](https://github.com/quocanh261997/finance-agent-zalos)
 
 ### Public forks / contribution lane
 
 These are public forks, not Mike's upstream projects:
 
-- [Open Mike's public hermes-agent fork](https://github.com/quocanh261997/hermes-agent) · upstream: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-- [Open Mike's public mcp-proxy fork](https://github.com/quocanh261997/mcp-proxy) · upstream: [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy)
+- [Open Mike's public hermes-agent fork](https://github.com/quocanh261997/hermes-agent)
+  · upstream: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- [Open Mike's public mcp-proxy fork](https://github.com/quocanh261997/mcp-proxy)
+  · upstream: [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy)
 
 ## Stack
 
+<!-- markdownlint-disable MD033 -->
 <details>
 <summary><code>$ cat stack.txt</code></summary>
 
@@ -70,6 +77,7 @@ These are public forks, not Mike's upstream projects:
 - `principle`: human-readable first, terminal flavor second
 
 </details>
+<!-- markdownlint-enable MD033 -->
 
 ## Connect
 
@@ -82,5 +90,3 @@ These are public forks, not Mike's upstream projects:
 ---
 
 `$ exit 0`
-
-Last reviewed: 2026-08-18 · This readout is editorial, not live telemetry.
